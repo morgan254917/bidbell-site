@@ -4,48 +4,6 @@
  "bids": [
   {
    "trade": "janitorial",
-   "title": "Pikes Peak Janitorial Base plus 4 Amended with Q&A",
-   "type": "Combined Synopsis/Solicitation",
-   "agency": "Veterans Affairs, Department Of",
-   "city": "Colorado Springs",
-   "state": "CO",
-   "due": "2026-12-01",
-   "due_at": "2026-12-01T15:00:00+00:00",
-   "due_precision": "time",
-   "set_aside": "Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
-   "link": "https://sam.gov/workspace/contract/opp/91bfa2c09c1040bfb43f692fbba69802/view",
-   "sol": "36C78627Q0040"
-  },
-  {
-   "trade": "janitorial",
-   "title": "FY27 Custodial Services in Support of U.S. Army Reserve Center in White Plains, MD",
-   "type": "Sources Sought",
-   "agency": "Dept Of Defense",
-   "city": "White Plains",
-   "state": "MD",
-   "due": "2026-12-01",
-   "due_at": "2026-12-01T18:00:00+00:00",
-   "due_precision": "time",
-   "set_aside": "",
-   "link": "https://sam.gov/workspace/contract/opp/4e86d9f48305473ea2a28c72322b1806/view",
-   "sol": "W15QKN27QA029"
-  },
-  {
-   "trade": "carpet",
-   "title": "637TRSS Carpet Cleaning",
-   "type": "Solicitation",
-   "agency": "Dept Of Defense",
-   "city": "Jbsa Lackland",
-   "state": "TX",
-   "due": "2026-12-01",
-   "due_at": "2026-12-01T20:00:00+00:00",
-   "due_precision": "time",
-   "set_aside": "Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
-   "link": "https://sam.gov/workspace/contract/opp/8c813adf60f24d628ee8f523a5306063/view",
-   "sol": "FA301626Q0012"
-  },
-  {
-   "trade": "janitorial",
    "title": "FY27 Custodial Services Requirement in supporting of U.S. Army Reserve Center in Romney, WV",
    "type": "Sources Sought",
    "agency": "Dept Of Defense",
